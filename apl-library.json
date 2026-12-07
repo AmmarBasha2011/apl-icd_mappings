@@ -2,7 +2,7 @@
   "name": "icd_mappings",
   "package": "icd-mappings",
   "version": "1.0.0",
-  "title": "مكتبة icd_mappings — مكتبة icdmappings للغة APL للغة APL",
+  "title": "مكتبة icd_mappings للغة APL",
   "description": "مكتبة icdmappings للغة APL. كلمات عربية للغة APL تلف حزمة icdmappings.",
   "entry": "icd_mappings_funcs.py",
   "license": "PSF-2.0",
